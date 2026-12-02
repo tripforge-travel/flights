@@ -1,7 +1,7 @@
 # flights: perf environment (namespace tripforge-shopping).
 image:
   repository: __ECR_REGISTRY__/tripforge/flights
-  tag: 0.1.0-97e6004
+  tag: 0.1.0-bc5b0ef
 replicas: 2
 resources:
   requests:
